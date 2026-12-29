@@ -67,18 +67,17 @@
     },
     {
       "name": "Tell the owner",
-      "type": "n8n-nodes-base.emailSend",
+      "type": "n8n-nodes-base.gmail",
       "typeVersion": 2.1,
       "position": [
         1120,
         0
       ],
       "parameters": {
-        "fromEmail": "alerts@example.com",
-        "toEmail": "you@example.com",
+        "sendTo": "you@example.com",
         "subject": "={{ $json.subject }}",
-        "emailFormat": "text",
-        "text": "={{ $json.body }}",
+        "emailType": "text",
+        "message": "={{ $json.body }}",
         "options": {
           "appendAttribution": false
         }
@@ -86,18 +85,17 @@
     },
     {
       "name": "Remind the customer",
-      "type": "n8n-nodes-base.emailSend",
+      "type": "n8n-nodes-base.gmail",
       "typeVersion": 2.1,
       "position": [
         896,
         192
       ],
       "parameters": {
-        "fromEmail": "hello@example.com",
-        "toEmail": "={{ $json.email }}",
+        "sendTo": "={{ $json.email }}",
         "subject": "=Your {{ $json.service }} appointment is tomorrow",
-        "emailFormat": "text",
-        "text": "=Hi {{ $json.name }}, this is a reminder for tomorrow at {{ $json.time }}. Reply to this email if you need to change it.",
+        "emailType": "text",
+        "message": "=Hi {{ $json.name }}, this is a reminder for tomorrow at {{ $json.time }}. Reply to this email if you need to change it.",
         "options": {
           "appendAttribution": false
         }

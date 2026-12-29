@@ -7,7 +7,7 @@ Each afternoon, emails tomorrow's customers one by one, marks each as reminded a
 ## Import
 
 1. In n8n: Workflows, then Import from File, and pick the JSON.
-2. Add your own SMTP credential to the email node. None is included.
+2. Add your own Gmail credential to the Gmail node, and replace the example addresses. No credential is included.
 3. Replace the example addresses and IDs with yours.
 4. Test with sample data before you rely on it.
 
